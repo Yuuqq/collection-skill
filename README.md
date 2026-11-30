@@ -22,7 +22,7 @@
 <p align="center">
   <img alt="status" src="https://img.shields.io/badge/status-active-22c55e?style=flat-square">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square">
-  <img alt="catalog" src="https://img.shields.io/badge/tools%20cataloged-232-8b5cf6?style=flat-square">
+  <img alt="catalog" src="https://img.shields.io/badge/tools%20cataloged-234-8b5cf6?style=flat-square">
   <img alt="platforms" src="https://img.shields.io/badge/platforms%20covered-19-e11d48?style=flat-square">
   <img alt="language" src="https://img.shields.io/badge/top%20lang-Python-3776AB?style=flat-square">
   <img alt="platform" src="https://img.shields.io/badge/platform-cross--platform-475569?style=flat-square">
@@ -112,16 +112,16 @@ Most Chinese-platform crawlers in the catalog are community reverse-engineered a
 
 ## 📊 Catalog snapshot
 
-> Auto-generated from `tool-catalog.json` · last refreshed `2026-11-23`
+> Auto-generated from `tool-catalog.json` · last refreshed `2026-11-30`
 
 | Category | Count | | Top languages |
 |----------|------:|---|---------------|
 | 🕸️ web-scraper | 55 | | Python · Java · Jupyter Notebook |
 | 🔌 api-collector | 49 | | Python · Rust · Go |
 | ⚡ dynamic-scraper | 51 | | Python · TypeScript · HTML |
-| 🤖 agent-skill | 45 | | Python · TypeScript · JavaScript |
-| 📚 dataset | 32 | | Python · HTML · JavaScript |
-| **Total** | **232** | | **Python (124)** leads |
+| 🤖 agent-skill | 46 | | Python · TypeScript · JavaScript |
+| 📚 dataset | 33 | | Python · HTML · JavaScript |
+| **Total** | **234** | | **Python (126)** leads |
 
 > 🆕 **New tools land every week.** The catalog auto-refreshes weekly — see what's newly added in each [weekly digest](../../releases). **Watch** the repo to get notified.
 
@@ -134,10 +134,10 @@ Most Chinese-platform crawlers in the catalog are community reverse-engineered a
   </tr>
   <tr>
     <td width="50%" align="center"><img src="docs/card-api-collector.svg" alt="api-collector card"/><br><sub><a href="docs/card-api-collector.svg">🔌 api-collector · 49 tools</a></sub></td>
-    <td width="50%" align="center"><img src="docs/card-agent-skill.svg" alt="agent-skill card"/><br><sub><a href="docs/card-agent-skill.svg">🤖 agent-skill · 45 tools</a></sub></td>
+    <td width="50%" align="center"><img src="docs/card-agent-skill.svg" alt="agent-skill card"/><br><sub><a href="docs/card-agent-skill.svg">🤖 agent-skill · 46 tools</a></sub></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="docs/card-dataset.svg" alt="dataset card"/><br><sub><a href="docs/card-dataset.svg">📚 dataset · 32 tools</a></sub></td>
+    <td colspan="2" align="center"><img src="docs/card-dataset.svg" alt="dataset card"/><br><sub><a href="docs/card-dataset.svg">📚 dataset · 33 tools</a></sub></td>
   </tr>
 </table>
 
