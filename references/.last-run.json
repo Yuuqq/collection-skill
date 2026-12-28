@@ -3,8 +3,8 @@
   "auth_mode": "token",
   "triggered_by": "scheduled (GitHub Actions)",
   "dry_run": false,
-  "new": 2,
-  "updated": 148,
-  "skipped": 1277,
-  "finished_at": "2026-12-21T10:52:15.033235+00:00"
+  "new": 1,
+  "updated": 149,
+  "skipped": 1274,
+  "finished_at": "2026-12-28T11:51:00.498876+00:00"
 }

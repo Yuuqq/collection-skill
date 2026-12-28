@@ -22,7 +22,7 @@
 <p align="center">
   <img alt="状态" src="https://img.shields.io/badge/状态-运行中-22c55e?style=flat-square">
   <img alt="许可证" src="https://img.shields.io/badge/许可证-MIT-blue?style=flat-square">
-  <img alt="编目工具" src="https://img.shields.io/badge/已编目工具-241-8b5cf6?style=flat-square">
+  <img alt="编目工具" src="https://img.shields.io/badge/已编目工具-242-8b5cf6?style=flat-square">
   <img alt="覆盖平台" src="https://img.shields.io/badge/覆盖平台-19-e11d48?style=flat-square">
   <img alt="主要语言" src="https://img.shields.io/badge/主要语言-Python-3776AB?style=flat-square">
   <img alt="平台" src="https://img.shields.io/badge/平台-跨平台-475569?style=flat-square">
@@ -112,7 +112,7 @@ git clone https://github.com/Yuuqq/collection-skill.git ~/.codex/skills/collecti
 
 ## 📊 编目概览
 
-> 由 `tool-catalog.json` 自动生成 · 最近刷新 `2026-12-21`
+> 由 `tool-catalog.json` 自动生成 · 最近刷新 `2026-12-28`
 
 | 类目 | 数量 | | 主要语言 |
 |------|----:|---|----------|
@@ -120,8 +120,8 @@ git clone https://github.com/Yuuqq/collection-skill.git ~/.codex/skills/collecti
 | 🔌 api-collector | 51 | | Python · Rust · Go |
 | ⚡ dynamic-scraper | 54 | | Python · TypeScript · HTML |
 | 🤖 agent-skill | 47 | | Python · TypeScript · JavaScript |
-| 📚 dataset | 34 | | Python · HTML · JavaScript |
-| **合计** | **241** | | **Python(130)** 居首 |
+| 📚 dataset | 35 | | Python · HTML · JavaScript |
+| **合计** | **242** | | **Python(131)** 居首 |
 
 > 🆕 **每周都有新工具入库。** 目录每周自动刷新 —— 在[每周 digest](../../releases) 中查看本周新增。Watch 本仓库即可收到通知。
 
@@ -137,7 +137,7 @@ git clone https://github.com/Yuuqq/collection-skill.git ~/.codex/skills/collecti
     <td width="50%" align="center"><img src="docs/card-agent-skill.svg" alt="agent-skill 卡片"/><br><sub><a href="docs/card-agent-skill.svg">🤖 agent-skill · 47 个工具</a></sub></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="docs/card-dataset.svg" alt="dataset 卡片"/><br><sub><a href="docs/card-dataset.svg">📚 dataset · 34 个工具</a></sub></td>
+    <td colspan="2" align="center"><img src="docs/card-dataset.svg" alt="dataset 卡片"/><br><sub><a href="docs/card-dataset.svg">📚 dataset · 35 个工具</a></sub></td>
   </tr>
 </table>
 

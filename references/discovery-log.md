@@ -9,6 +9,26 @@ Append-only history of catalog refresh runs. Newest at top.
 ---
 
 
+## 2026-12-28 11:51 (UTC)
+
+- **Categories:** web-scraper, dynamic-scraper, api-collector, agent-skill, dataset
+- **New entries:** 1
+- **Updated entries:** 149
+- **Skipped (dedupe / filtered):** 1274
+- **LLM excluded:** 0
+- **Effective judging mode:** llm
+- **Errors:** see stderr above
+- **Auth mode:** token
+- **Triggered by:** scheduled (GitHub Actions)
+
+- **Per category:**
+  - `web-scraper`: +0 new, ~30 updated, 131 filtered
+  - `dynamic-scraper`: +0 new, ~30 updated, 521 filtered
+  - `api-collector`: +0 new, ~30 updated, 533 filtered
+  - `agent-skill`: +0 new, ~30 updated, 30 filtered
+  - `dataset`: +1 new, ~29 updated, 59 filtered
+
+
 ## 2026-12-21 10:52 (UTC)
 
 - **Categories:** web-scraper, dynamic-scraper, api-collector, agent-skill, dataset

@@ -22,7 +22,7 @@
 <p align="center">
   <img alt="状態" src="https://img.shields.io/badge/状態-稼働中-22c55e?style=flat-square">
   <img alt="ライセンス" src="https://img.shields.io/badge/ライセンス-MIT-blue?style=flat-square">
-  <img alt="カタログ数" src="https://img.shields.io/badge/収録ツール-241-8b5cf6?style=flat-square">
+  <img alt="カタログ数" src="https://img.shields.io/badge/収録ツール-242-8b5cf6?style=flat-square">
   <img alt="対象プラットフォーム" src="https://img.shields.io/badge/対象プラットフォーム-19-e11d48?style=flat-square">
   <img alt="主要言語" src="https://img.shields.io/badge/主要言語-Python-3776AB?style=flat-square">
   <img alt="プラットフォーム" src="https://img.shields.io/badge/プラットフォーム-クロスプラットフォーム-475569?style=flat-square">
@@ -112,7 +112,7 @@ git clone https://github.com/Yuuqq/collection-skill.git ~/.codex/skills/collecti
 
 ## 📊 カタログ概況
 
-> `tool-catalog.json` から自動生成 · 最終更新 `2026-12-21`
+> `tool-catalog.json` から自動生成 · 最終更新 `2026-12-28`
 
 | カテゴリ | 件数 | | 主要言語 |
 |----------|----:|---|----------|
@@ -120,8 +120,8 @@ git clone https://github.com/Yuuqq/collection-skill.git ~/.codex/skills/collecti
 | 🔌 api-collector | 51 | | Python · Rust · Go |
 | ⚡ dynamic-scraper | 54 | | Python · TypeScript · HTML |
 | 🤖 agent-skill | 47 | | Python · TypeScript · JavaScript |
-| 📚 dataset | 34 | | Python · HTML · JavaScript |
-| **合計** | **241** | | **Python(130)** が最多 |
+| 📚 dataset | 35 | | Python · HTML · JavaScript |
+| **合計** | **242** | | **Python(131)** が最多 |
 
 > 🆕 **毎週新しいツールが追加されます。** カタログは毎週自動更新されます。新規追加は[週次ダイジェスト](../../releases)で確認できます。Watch すると通知が届きます。
 
@@ -137,7 +137,7 @@ git clone https://github.com/Yuuqq/collection-skill.git ~/.codex/skills/collecti
     <td width="50%" align="center"><img src="docs/card-agent-skill.svg" alt="agent-skill カード"/><br><sub><a href="docs/card-agent-skill.svg">🤖 agent-skill · 47ツール</a></sub></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="docs/card-dataset.svg" alt="dataset カード"/><br><sub><a href="docs/card-dataset.svg">📚 dataset · 34ツール</a></sub></td>
+    <td colspan="2" align="center"><img src="docs/card-dataset.svg" alt="dataset カード"/><br><sub><a href="docs/card-dataset.svg">📚 dataset · 35ツール</a></sub></td>
   </tr>
 </table>
 
